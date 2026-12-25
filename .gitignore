@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+tmp/
+source.gif
+ref.gif
+ref.mp4
+preview_*.png
